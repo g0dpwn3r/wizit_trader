@@ -1,1 +1,104 @@
-//
+// Fonts
+@import url('https://fonts.googleapis.com/css?family=Nunito');
+
+// Variables
+@import 'variables';
+
+// Bootstrap
+@import '~bootstrap/scss/bootstrap';
+
+body {
+  font-size: 16px;
+  #wrapper{
+    margin: 0px;
+    padding: 0px;
+    #nav{
+      width: 100%;
+      margin-left: auto;
+      margin-right: auto;
+      #login{
+        height: 75%;
+        float: right;
+        display: inline-block;
+        margin-top: -25px;
+        width: 25%;
+        overflow: auto;
+        margin-left: auto;
+
+        #login_btn {
+          margin-left: auto;
+          background-color: white;
+        }
+
+        #register_forgot_password {
+          #register_link  {
+            margin-left:  4.5%;
+          }
+
+          #forgot_password {
+            margin-left: 30.5%;
+          }
+        }
+      }
+      #nav_list{
+        list-style-type: none; /*to remove bullets*/
+        text-align: center;
+        margin: 0 auto;
+        padding: 0px;
+        display:table;
+        overflow: hidden;
+        .nav-item{
+          float: left;
+          padding: 2px;
+          width: 150px;
+          margin-left: auto ;
+          margin-right: auto ;
+        }
+
+      }
+    }
+    #register {
+      clear: both;
+      margin: auto;
+      width: 75%;
+      h3  {
+        text-align: center;
+      }
+      #register_form  {
+        margin: auto;
+        width: 100%;
+        .row  {
+          width:100%;
+          display:block;
+          .form-group {
+            margin: 25px;
+            padding: 25px;
+            width: 100%;
+            .form-controll  {
+                margin-left: 60%;
+                float: right;
+                display: block;
+            }
+
+            label {
+             	width: 250px;
+              display: inline-block;
+              text-align: right;
+              float: left;
+            }
+
+            label:after {
+              content: ":";
+            }
+
+            button  {
+              margin-top: 5%;
+              margin-left: 25%;
+              float: right;
+            }
+          }
+        }
+      }
+    }
+  }
+}

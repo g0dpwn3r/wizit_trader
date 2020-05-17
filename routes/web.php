@@ -12,7 +12,10 @@ use Illuminate\Support\Facades\Route;
 | contains the "web" middleware group. Now create something great!
 |
 */
-
-Route::get('/', function () {
-    return view('welcome');
-});
+//Get request
+Route::get('/', 'HomeController@index');
+Route::get('/register', 'RegisterController@index');
+//Post requests
+Route::post('/proclogin', 'LoginController@login');
+Route::post('/procregister', 'RegisterController@register');
+Route::post('/procregister/checkemail', 'RegisterController@checkemail');
