@@ -17,6 +17,8 @@ class Users extends Migration
         $table->id();
         $table->string('email');
         $table->string('password');
+        $table->string('remember_token')->nullable();
+        $table->boolean('active');
         $table->timestamps();
       });
     }
@@ -28,6 +30,6 @@ class Users extends Migration
      */
     public function down()
     {
-        //
+      Schema::dropIfExists('users');
     }
 }

@@ -19,3 +19,4 @@ Route::get('/register', 'RegisterController@index');
 Route::post('/proclogin', 'LoginController@login');
 Route::post('/procregister', 'RegisterController@register');
 Route::post('/procregister/checkemail', 'RegisterController@checkemail');
+Route::post('/procregister/checkpassword', 'RegisterController@checkpassword');

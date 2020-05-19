@@ -14,16 +14,25 @@ class RegisterController extends Controller
 
     public function checkemail(Request $request)  {
       if($request->filled('reg_email'))  {
-        $request->validate(['reg_email' => 'required|string|email']);
+        $validator = $request->validate(['reg_email' => 'required|string|email']);
         $response = $request->all();
         $user = User::where('email', $response['reg_email'])->first();
         if($response['reg_email'] == $user->email)  {
-          return response()->json(['data' => false]);
+          return response()->json(['data' => true]);
         } else {
-          return response()->json(['data' => 'success']);
+          return response()->json(['data' => false]);
         }
       } else {
-        return response()->json(['data' => 'No email provided'], 500);
+        return response()->json(['errors' => 'No email provided'], 500);
+      }
+    }
+
+    public function checkpassword(Request $request) {
+      if($request->filled('reg_password'))  {
+        $validator = $request->validate(['reg_password' => 'required|min:6']);
+        if(!$validator->fails()) {
+          return response()->json(['data' => 'Password valid']);
+        }
       }
     }
 
@@ -33,14 +42,14 @@ class RegisterController extends Controller
           'reg_email' => 'required|string|email',
           'reg_password' => 'required|string'
         ]);
-        $response = $request->all();
+        $response = $request->only('reg_email', 'reg_password');
         $user->email = $response['reg_email'];
-        $user->password = password_hash($response['reg_password'], PASSWORD_BCRYPT);
+        $user->password = hash::make($response['reg_password']);
         $user->token = $response['_token'];
         $user->save();
-        return response()->json(['data' => 'success']);
+        return response()->json(['data' => true]);
       } else {
-        return response()->json(['data' => false]);
+        return response()->json(['errors' => 'No valid data provided'], 500);
       }
     }
 
