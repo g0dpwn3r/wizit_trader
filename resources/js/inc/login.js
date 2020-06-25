@@ -14,10 +14,10 @@ function do_login(e) {
 
 function login_error(xhr, status, errors)  {
   response = $.parseJSON(xhr.responseText);
-  display_error('red', response.message)
+  display_login_error('red', response.message)
 }
 
-function display_error(color, text) {
+function display_login_error(color, text) {
   var error = $('#login_error');
   error.text('');
   error.css({color: color});

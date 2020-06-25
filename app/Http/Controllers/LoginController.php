@@ -18,7 +18,6 @@ class LoginController extends Controller
      'login_password' => 'required|string'
       ]);
       $response = $request->only('login_email', 'login_password');
-      $user = User::where('email', $response['login_email'])->first();
       if(Auth::guard('api')->attempt(['email' => $response['login_email'], 'password' => $response['login_password']])) {
         return redirect()->intended('/');
       } else {

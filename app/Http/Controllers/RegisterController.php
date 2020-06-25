@@ -12,11 +12,13 @@ class RegisterController extends Controller
       return view('register');
     }
 
-    public function checkemail(Request $request)  {
+    public function checkemail(Request $request, User $user)  {
       if($request->filled('reg_email'))  {
         $validator = $request->validate(['reg_email' => 'required|string|email']);
         $response = $request->all();
-        $user = User::where('email', $response['reg_email'])->first();
+        $user = new User();
+        $data = $user::where('email', $response['reg_email']);
+        dd($data->email);
         if($response['reg_email'] == $user->email)  {
           return response()->json(['data' => true]);
         } else {
@@ -47,7 +49,7 @@ class RegisterController extends Controller
         $user->password = hash::make($response['reg_password']);
         $user->token = $response['_token'];
         $user->save();
-        return response()->json(['data' => true]);
+        return redirect()->intended('/');
       } else {
         return response()->json(['errors' => 'No valid data provided'], 500);
       }

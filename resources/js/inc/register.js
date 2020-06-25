@@ -28,6 +28,9 @@ function check_email(e) {
 }
 
 function check_password() {
+
+  var csrf_token = $('meta[name="csrf-token"]').attr('content');
+
   $.ajax({
     type: 'POST',
     url: '/procregister/checkpassword',
@@ -52,18 +55,18 @@ function register() {
 function register_success(data) {
   response = $.parseJSON(data);
   if(!response.data)  {
-    display_error('red', response.data);
+    display_register_error('red', response.data);
   } else {
-    display_error('green', response.data);
+    display_register_error('green', response.data);
   }
 }
 
 function register_error(xhr, status, errors)  {
   response = $.parseJSON(xhr.responseText);
-  display_error('red', response.message)
+  display_register_error('red', response.message)
 }
 
-function display_error(color, text) {
+function display_register_error(color, text) {
   var error = $('#register_error');
   error.text('');
   error.css({color: color});
