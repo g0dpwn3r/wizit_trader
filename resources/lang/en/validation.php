@@ -40,6 +40,10 @@ return [
     'dimensions' => 'The :attribute has invalid image dimensions.',
     'distinct' => 'The :attribute field has a duplicate value.',
     'email' => 'The :attribute must be a valid email address.',
+    'email_check_true' => 'Email is available',
+    'email_check_false' => 'Email is not available',
+    'password_check_true' => 'Password is valid',
+    'register_error' => 'Form fields not filled in',
     'ends_with' => 'The :attribute must end with one of the following: :values.',
     'exists' => 'The selected :attribute is invalid.',
     'file' => 'The :attribute must be a file.',
@@ -146,6 +150,7 @@ return [
     |
     */
 
-    'attributes' => [],
+    'attributes' => [
+    ],
 
 ];

@@ -10,6 +10,8 @@ function do_login(e) {
     data: {_token: csrf_token, login_email: $('#login_email').val(), login_password: $('#login_password').val()},
     error:  login_error
   })
+
+  return false;
 }
 
 function login_error(xhr, status, errors)  {

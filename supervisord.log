@@ -1,0 +1,141 @@
+2020-10-01 18:45:55,875 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2020-10-01 18:45:55,876 INFO Included extra file "/etc/supervisor/conf.d/supervisord-apache2.conf" during parsing
+2020-10-01 18:45:55,876 INFO Included extra file "/etc/supervisor/conf.d/supervisord-mysqld.conf" during parsing
+2020-10-01 18:45:55,880 INFO RPC interface 'supervisor' initialized
+2020-10-01 18:45:55,880 CRIT Server 'unix_http_server' running without any HTTP authentication checking
+2020-10-01 18:45:55,881 INFO supervisord started with pid 1
+2020-10-01 18:45:56,885 INFO spawned: 'apache2' with pid 503
+2020-10-01 18:45:56,890 INFO spawned: 'mysqld' with pid 504
+2020-10-01 18:45:58,395 INFO success: apache2 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2020-10-01 18:45:58,395 INFO success: mysqld entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2020-10-01 18:46:10,410 WARN received SIGINT indicating exit request
+2020-10-01 18:46:10,410 INFO waiting for apache2, mysqld to die
+2020-10-01 18:46:11,153 INFO stopped: mysqld (exit status 0)
+2020-10-01 18:46:11,189 INFO stopped: apache2 (exit status 0)
+2020-10-01 18:46:11,189 INFO reaped unknown pid 510 (exit status 0)
+2020-10-01 18:46:20,281 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2020-10-01 18:46:20,281 INFO Included extra file "/etc/supervisor/conf.d/supervisord-apache2.conf" during parsing
+2020-10-01 18:46:20,281 INFO Included extra file "/etc/supervisor/conf.d/supervisord-mysqld.conf" during parsing
+2020-10-01 18:46:20,287 INFO RPC interface 'supervisor' initialized
+2020-10-01 18:46:20,287 CRIT Server 'unix_http_server' running without any HTTP authentication checking
+2020-10-01 18:46:20,288 INFO supervisord started with pid 1
+2020-10-01 18:46:21,292 INFO spawned: 'apache2' with pid 27
+2020-10-01 18:46:21,297 INFO spawned: 'mysqld' with pid 28
+2020-10-01 18:46:22,798 INFO success: apache2 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2020-10-01 18:46:22,798 INFO success: mysqld entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2020-10-01 18:49:35,370 INFO exited: apache2 (exit status 0; expected)
+2020-10-01 18:49:36,372 INFO spawned: 'apache2' with pid 601
+2020-10-01 18:49:37,414 INFO success: apache2 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2020-10-01 18:50:23,434 INFO exited: apache2 (exit status 0; expected)
+2020-10-01 18:50:24,439 INFO spawned: 'apache2' with pid 649
+2020-10-01 18:50:25,482 INFO success: apache2 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2020-10-01 18:51:33,097 INFO exited: apache2 (exit status 0; expected)
+2020-10-01 18:51:34,101 INFO spawned: 'apache2' with pid 698
+2020-10-01 18:51:35,144 INFO success: apache2 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2020-10-01 18:52:47,235 WARN received SIGTERM indicating exit request
+2020-10-01 18:52:47,235 INFO waiting for apache2, mysqld to die
+2020-10-01 18:52:48,237 INFO stopped: mysqld (exit status 0)
+2020-10-01 18:52:48,275 INFO stopped: apache2 (exit status 0)
+2020-10-01 18:52:50,020 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2020-10-01 18:52:50,020 INFO Included extra file "/etc/supervisor/conf.d/supervisord-apache2.conf" during parsing
+2020-10-01 18:52:50,020 INFO Included extra file "/etc/supervisor/conf.d/supervisord-mysqld.conf" during parsing
+2020-10-01 18:52:50,025 INFO RPC interface 'supervisor' initialized
+2020-10-01 18:52:50,025 CRIT Server 'unix_http_server' running without any HTTP authentication checking
+2020-10-01 18:52:50,025 INFO supervisord started with pid 1
+2020-10-01 18:52:51,029 INFO spawned: 'apache2' with pid 27
+2020-10-01 18:52:51,033 INFO spawned: 'mysqld' with pid 28
+2020-10-01 18:52:52,558 INFO success: apache2 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2020-10-01 18:52:52,558 INFO success: mysqld entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2020-10-01 19:10:29,016 INFO exited: apache2 (exit status 0; expected)
+2020-10-01 19:10:30,020 INFO spawned: 'apache2' with pid 535
+2020-10-01 19:10:31,061 INFO success: apache2 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2020-10-01 19:37:20,224 INFO exited: apache2 (exit status 0; expected)
+2020-10-01 19:37:21,228 INFO spawned: 'apache2' with pid 593
+2020-10-01 19:37:22,270 INFO success: apache2 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2020-10-01 19:37:54,312 WARN received SIGTERM indicating exit request
+2020-10-01 19:37:54,312 INFO waiting for apache2, mysqld to die
+2020-10-01 19:37:55,314 INFO stopped: mysqld (exit status 0)
+2020-10-01 19:37:55,355 INFO stopped: apache2 (exit status 0)
+2020-10-03 17:47:59,249 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2020-10-03 17:47:59,249 INFO Included extra file "/etc/supervisor/conf.d/supervisord-apache2.conf" during parsing
+2020-10-03 17:47:59,249 INFO Included extra file "/etc/supervisor/conf.d/supervisord-mysqld.conf" during parsing
+2020-10-03 17:47:59,258 INFO RPC interface 'supervisor' initialized
+2020-10-03 17:47:59,259 CRIT Server 'unix_http_server' running without any HTTP authentication checking
+2020-10-03 17:47:59,259 INFO supervisord started with pid 1
+2020-10-03 17:48:00,262 INFO spawned: 'apache2' with pid 27
+2020-10-03 17:48:00,265 INFO spawned: 'mysqld' with pid 28
+2020-10-03 17:48:01,818 INFO success: apache2 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2020-10-03 17:48:01,819 INFO success: mysqld entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2020-10-03 19:39:52,559 WARN received SIGTERM indicating exit request
+2020-10-03 19:39:52,560 INFO waiting for apache2, mysqld to die
+2020-10-03 19:39:53,562 INFO stopped: mysqld (exit status 0)
+2020-10-03 19:39:53,602 INFO stopped: apache2 (exit status 0)
+2020-10-03 19:41:09,113 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2020-10-03 19:41:09,113 INFO Included extra file "/etc/supervisor/conf.d/supervisord-apache2.conf" during parsing
+2020-10-03 19:41:09,113 INFO Included extra file "/etc/supervisor/conf.d/supervisord-mysqld.conf" during parsing
+2020-10-03 19:41:09,120 INFO RPC interface 'supervisor' initialized
+2020-10-03 19:41:09,120 CRIT Server 'unix_http_server' running without any HTTP authentication checking
+2020-10-03 19:41:09,120 INFO supervisord started with pid 1
+2020-10-03 19:41:10,124 INFO spawned: 'apache2' with pid 27
+2020-10-03 19:41:10,128 INFO spawned: 'mysqld' with pid 28
+2020-10-03 19:41:11,671 INFO success: apache2 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2020-10-03 19:41:11,671 INFO success: mysqld entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2020-10-03 20:16:47,475 WARN received SIGTERM indicating exit request
+2020-10-03 20:16:47,476 INFO waiting for apache2, mysqld to die
+2020-10-03 20:16:48,478 INFO stopped: mysqld (exit status 0)
+2020-10-03 20:16:48,586 INFO stopped: apache2 (exit status 0)
+2020-10-11 08:03:03,809 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2020-10-11 08:03:03,809 INFO Included extra file "/etc/supervisor/conf.d/supervisord-apache2.conf" during parsing
+2020-10-11 08:03:03,809 INFO Included extra file "/etc/supervisor/conf.d/supervisord-mysqld.conf" during parsing
+2020-10-11 08:03:03,816 INFO RPC interface 'supervisor' initialized
+2020-10-11 08:03:03,816 CRIT Server 'unix_http_server' running without any HTTP authentication checking
+2020-10-11 08:03:03,816 INFO supervisord started with pid 1
+2020-10-11 08:03:04,820 INFO spawned: 'apache2' with pid 27
+2020-10-11 08:03:04,824 INFO spawned: 'mysqld' with pid 28
+2020-10-11 08:03:06,359 INFO success: apache2 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2020-10-11 08:03:06,359 INFO success: mysqld entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2020-10-11 08:07:32,713 WARN received SIGTERM indicating exit request
+2020-10-11 08:07:32,713 INFO waiting for apache2, mysqld to die
+2020-10-11 08:07:33,356 INFO stopped: mysqld (exit status 0)
+2020-10-11 08:07:33,392 INFO stopped: apache2 (exit status 0)
+2020-10-11 08:07:33,392 INFO reaped unknown pid 29 (exit status 0)
+2020-10-11 08:09:00,211 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2020-10-11 08:09:00,211 INFO Included extra file "/etc/supervisor/conf.d/supervisord-apache2.conf" during parsing
+2020-10-11 08:09:00,211 INFO Included extra file "/etc/supervisor/conf.d/supervisord-mysqld.conf" during parsing
+2020-10-11 08:09:00,217 INFO RPC interface 'supervisor' initialized
+2020-10-11 08:09:00,218 CRIT Server 'unix_http_server' running without any HTTP authentication checking
+2020-10-11 08:09:00,218 INFO supervisord started with pid 1
+2020-10-11 08:09:01,222 INFO spawned: 'apache2' with pid 27
+2020-10-11 08:09:01,225 INFO spawned: 'mysqld' with pid 28
+2020-10-11 08:09:02,754 INFO success: apache2 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2020-10-11 08:09:02,754 INFO success: mysqld entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2020-10-11 08:10:27,868 WARN received SIGTERM indicating exit request
+2020-10-11 08:10:27,869 INFO waiting for apache2, mysqld to die
+2020-10-11 08:10:28,625 INFO stopped: mysqld (exit status 0)
+2020-10-11 08:10:28,731 INFO stopped: apache2 (exit status 0)
+2020-10-11 08:10:28,731 INFO reaped unknown pid 29 (exit status 0)
+2020-10-11 08:10:30,409 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2020-10-11 08:10:30,410 INFO Included extra file "/etc/supervisor/conf.d/supervisord-apache2.conf" during parsing
+2020-10-11 08:10:30,410 INFO Included extra file "/etc/supervisor/conf.d/supervisord-mysqld.conf" during parsing
+2020-10-11 08:10:30,416 INFO RPC interface 'supervisor' initialized
+2020-10-11 08:10:30,416 CRIT Server 'unix_http_server' running without any HTTP authentication checking
+2020-10-11 08:10:30,416 INFO supervisord started with pid 1
+2020-10-11 08:10:31,419 INFO spawned: 'apache2' with pid 27
+2020-10-11 08:10:31,422 INFO spawned: 'mysqld' with pid 28
+2020-10-11 08:10:32,952 INFO success: apache2 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2020-10-11 08:10:32,953 INFO success: mysqld entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2020-10-11 08:11:13,006 WARN received SIGTERM indicating exit request
+2020-10-11 08:11:13,007 INFO waiting for apache2, mysqld to die
+2020-10-11 08:11:13,839 INFO stopped: mysqld (exit status 0)
+2020-10-11 08:11:13,872 INFO stopped: apache2 (exit status 0)
+2020-10-11 08:11:13,872 INFO reaped unknown pid 34 (exit status 0)
+2020-10-11 08:12:36,874 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2020-10-11 08:12:36,874 INFO Included extra file "/etc/supervisor/conf.d/supervisord-apache2.conf" during parsing
+2020-10-11 08:12:36,874 INFO Included extra file "/etc/supervisor/conf.d/supervisord-mysqld.conf" during parsing
+2020-10-11 08:12:36,881 INFO RPC interface 'supervisor' initialized
+2020-10-11 08:12:36,881 CRIT Server 'unix_http_server' running without any HTTP authentication checking
+2020-10-11 08:12:36,881 INFO supervisord started with pid 1
+2020-10-11 08:12:37,886 INFO spawned: 'apache2' with pid 27
+2020-10-11 08:12:37,889 INFO spawned: 'mysqld' with pid 28
+2020-10-11 08:12:39,444 INFO success: apache2 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2020-10-11 08:12:39,444 INFO success: mysqld entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)

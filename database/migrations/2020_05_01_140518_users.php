@@ -15,10 +15,10 @@ class Users extends Migration
     {
       Schema::create('users', function (Blueprint $table) {
         $table->id();
-        $table->string('email');
-        $table->string('password');
+        $table->string('email', 60);
+        $table->string('password', 60);
         $table->string('remember_token')->nullable();
-        $table->boolean('active');
+        $table->boolean('active')->default(0);
         $table->timestamps();
       });
     }

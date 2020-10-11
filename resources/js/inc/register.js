@@ -10,6 +10,8 @@ function do_register(e) {
     data: {_token: csrf_token, reg_email: $('#reg_email').val(), reg_password: $('#reg_password').val()},
     error: register_error
   });
+
+  return false;
 }
 
 function check_email(e) {
@@ -40,24 +42,13 @@ function check_password() {
   });
 }
 
-function register() {
-  function check_password() {
-    $.ajax({
-      type: 'POST',
-      url: '/procregister',
-      data: {_token: csrf_token, reg_email: $('#reg_password').val(), reg_password: $('#reg_password').val()},
-      success: register_success,
-      error: register_error
-    });
-  }
-}
 
 function register_success(data) {
-  response = $.parseJSON(data);
+  response = data;
   if(!response.data)  {
-    display_register_error('red', response.data);
+    display_register_error('red', response.message);
   } else {
-    display_register_error('green', response.data);
+    display_register_error('green', response.message);
   }
 }
 
