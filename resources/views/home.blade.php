@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html>
   <head>
-    @include('components.head')
+    @include('pages.components.head')
   </head>
   <body>
     <div id='wrapper'>
-      @include('components.banner')
+      @include('pages.components.banner')
     </div>
   </body>
 </html>

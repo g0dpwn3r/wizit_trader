@@ -16,18 +16,23 @@ body {
       width: 100%;
       margin-left: auto;
       margin-right: auto;
+
+      #title  {
+        margin-top: 0.5%;
+        text-align: center;
+      }
+
       #login{
         height: 75%;
-        float: right;
-        display: inline-block;
-        margin-top: -25px;
-        width: 25%;
-        overflow: auto;
-        margin-left: auto;
+        margin-top: 0.5%;
 
         #login_btn {
           margin-left: auto;
           background-color: white;
+        }
+
+        #login_remember {
+          margin-left: 0.5%;
         }
 
         #register_forgot_password {
@@ -36,7 +41,7 @@ body {
           }
 
           #forgot_password {
-            margin-left: 30.5%;
+            margin-left: 20%;
           }
         }
       }

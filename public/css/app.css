@@ -10914,14 +10914,14 @@ body #wrapper #nav {
   margin-right: auto;
 }
 
+body #wrapper #nav #title {
+  margin-top: 0.5%;
+  text-align: center;
+}
+
 body #wrapper #nav #login {
   height: 75%;
-  float: right;
-  display: inline-block;
-  margin-top: -25px;
-  width: 25%;
-  overflow: auto;
-  margin-left: auto;
+  margin-top: 0.5%;
 }
 
 body #wrapper #nav #login #login_btn {
@@ -10929,12 +10929,16 @@ body #wrapper #nav #login #login_btn {
   background-color: white;
 }
 
+body #wrapper #nav #login #login_remember {
+  margin-left: 0.5%;
+}
+
 body #wrapper #nav #login #register_forgot_password #register_link {
   margin-left: 4.5%;
 }
 
 body #wrapper #nav #login #register_forgot_password #forgot_password {
-  margin-left: 30.5%;
+  margin-left: 20%;
 }
 
 body #wrapper #nav #nav_list {
