@@ -18,9 +18,9 @@ class RegisterController extends Controller
         $response = $request->only('reg_email');
         $data = $user::where('email', $response['reg_email'])->first();
         if($response['reg_email'] == $user->email)  {
-          return response()->json(['data' => true, 'message' => __('validation.email_check_true')]);
-        } else {
           return response()->json(['data' => false, 'message' => __('validation.email_check_false')]);
+        } else {
+          return response()->json(['data' => true, 'message' => __('validation.email_check_true')]);
         }
       } else {
         return response()->json(['message' => __('validation.filled')], 500);
@@ -45,11 +45,12 @@ class RegisterController extends Controller
           'reg_password' => 'required|string'
         ]);
         $response = $request->only('reg_email', 'reg_password', '_token');
-        $user->email = $response['reg_email'];
-        $user->password = $user->hashPassword($response['reg_password']);
-        $user->remember_token = $response['_token'];
-        $user->save();
-        return redirect()->intended('/');
+        $user = User::create([
+          'email' => $response['reg_email'],
+          'password' => Hash::make($response['reg_password']),
+          'remember_token' => $response['_token']
+        ]);
+        return redirect('/');
       } else {
         return response()->json(['message' => __('validation.register_error')], 500);
       }

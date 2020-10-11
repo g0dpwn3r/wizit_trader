@@ -14,7 +14,7 @@ class User extends Authenticatable
   protected $fillable = ['email', 'password', 'remember_token', 'created_at', 'updated_at'];
   protected $table = 'users';
 
-  public function hashPassword($val)  {
-    return Hash::make($val);
+  public function getAuthPassword() {
+    return $this->password;
   }
 }
