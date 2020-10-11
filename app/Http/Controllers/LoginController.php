@@ -19,8 +19,8 @@ class LoginController extends Controller
        'login_email'    => 'required|string|email',
        'login_password' => 'required|string'
       ]);
-      $response = $request->only('login_email', 'login_password');
-      if(Auth::attempt(['email' => $response['login_email'], 'password' => $response['login_password']])) {
+      $response = $request->only('login_email', 'login_password', 'login_remember');
+      if(Auth::attempt(['email' => $response['login_email'], 'password' => $response['login_password']], $response['login_remember'])) {
         return redirect('/');
       } else {
         return response()->json(['message' => __('auth.failed')], 500);

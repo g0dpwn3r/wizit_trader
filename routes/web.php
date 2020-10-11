@@ -12,9 +12,13 @@ use Illuminate\Support\Facades\Route;
 | contains the "web" middleware group. Now create something great!
 |
 */
+
+//Logic
+Auth::routes(['verify' => true]);
 //Get request
 Route::get('/', 'HomeController@index');
 Route::get('/register', 'RegisterController@index');
+Route::get('/dashboard', 'DashboardController@index');
 //Post requests
 Route::post('/proclogin', 'LoginController@login');
 Route::post('/procregister', 'RegisterController@register');
