@@ -1,1 +1,9 @@
-I want this website to be a trading platform where everything can be sold and everythig can be traded with everybody it should work on tor and it sa marketplace for everything i want to make 30% commision on all the sales this should have been ali express befora ali existed 
+I want this website to be a trading platform where everything can be sold and everythig can be traded with everybody it should work on tor and it sa marketplace for everything i want to make 30% commision on all the sales this should have been ali express befora ali existed #!/bin/bash
+
+# Ga naar je repo
+cd /path/to/repo || exit 1
+
+echo "Grootste bestanden in de repo (excl. gitignored):"
+
+# Lijst alle files die Git trackt, check grootte, sorteer
+git ls-files -z | xargs -0 du -h | sort -hr | head -n 20
